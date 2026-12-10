@@ -25,6 +25,7 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+```
 index.html
 
 
@@ -326,7 +327,7 @@ button:hover {
     padding: 18px;
   }
 }
-
+```
 
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-09 222647.png>)
